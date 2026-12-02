@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Domingo Pronto de Natal · as 4 aulas prontas antes de 29/11</title>
+<title>Domingo Pronto de Natal · as aulas de Natal prontas para dezembro</title>
 <meta name="description" content="4 aulas de Natal para o ministério infantil (4 a 8 anos), com roteiro minuto a minuto, 16 cenas, 8 atividades e apresentação de Natal. PDF de 63 páginas.">
-<meta property="og:title" content="Domingo Pronto de Natal · as 4 aulas prontas antes de 29/11">
+<meta property="og:title" content="Domingo Pronto de Natal · as aulas de Natal prontas para dezembro">
 <meta property="og:image" content="https://joaovictor-ops.github.io/domingo-pronto/natal/img/capa.jpg">
 <meta name="robots" content="noindex, nofollow"><!-- V2 em teste: não indexar -->
 <script>
@@ -86,10 +86,10 @@ footer{background:#F5F5F5;padding:24px 0 30px;font-size:14px;color:var(--muted)}
 </style>
 </head>
 <body>
-<div class="topo" id="faltam">1º domingo do Advento: <b>29/11</b>. As 4 aulas seguem 29/11, 06/12, 13/12 e 20/12.</div>
+<div class="topo" id="faltam">Ainda dá tempo: domingos 06/12, 13/12 e 20/12 antes do Natal.</div>
 <div class="hero" data-secao="hero"><div class="wrap">
   <div class="f" style="font-size:16px"><span class="lg"></span> Domingo Pronto de Natal</div>
-  <h1>As 4 aulas de Natal da sua turma, <em>prontas antes de 29/11.</em></h1>
+  <h1>As 4 aulas de Natal da sua turma, <em>prontas para os domingos de dezembro.</em></h1>
   <p class="sub">Ministério infantil, 4 a 8 anos. Imprima, leia o roteiro e conduza. A apresentação de Natal sai das próprias aulas.</p>
   <div class="pilha">
     <img src="t/capa.jpg" alt="Capa do Domingo Pronto de Natal" width="420" height="594">
@@ -162,7 +162,7 @@ footer{background:#F5F5F5;padding:24px 0 30px;font-size:14px;color:var(--muted)}
     <div class="plano">
       <h3>As 4 aulas de Natal</h3>
       <div class="v">R$ 24,90 <small>compra única</small></div>
-      <ul><li>4 aulas completas (29/11 a 20/12)</li><li>apresentação, fantoches, bingo, 7 erros e cartão</li><li>PDF A4 de 63 páginas</li></ul>
+      <ul><li>4 aulas completas (dá para usar até 20/12)</li><li>apresentação, fantoches, bingo, 7 erros e cartão</li><li>PDF A4 de 63 páginas</li></ul>
       <a class="btn cta sec" data-botao="plano_aulas" href="#">Quero as 4 aulas</a>
     </div>
     <div class="plano top">
@@ -183,7 +183,7 @@ footer{background:#F5F5F5;padding:24px 0 30px;font-size:14px;color:var(--muted)}
   <details><summary>Como eu recebo?</summary><p>Após a confirmação do pagamento, a Kiwify envia por e-mail o acesso à área de membros. Lá está o PDF para baixar e imprimir.</p></details>
   <details><summary>Preciso de impressora colorida?</summary><p>Não. Tudo funciona em preto e branco.</p></details>
   <details><summary>Minha igreja não usa a coroa do Advento. Serve?</summary><p>Serve. A vela é opcional; é só pular esse passo.</p></details>
-  <details><summary>E se a minha turma começar depois de 29/11?</summary><p>Siga a ordem das aulas. A história faz sentido do começo ao fim, mesmo que as datas não batam.</p></details>
+  <details><summary>Comprei em dezembro. Ainda dá para usar?</summary><p>Sim. Siga as aulas na ordem a partir do próximo domingo. Se sobrarem só 3 domingos, use a Aula 4 (o nascimento) no último domingo antes do Natal, ou junte duas aulas num domingo. A história faz sentido do começo ao fim.</p></details>
   <details><summary>Serve para qualquer igreja?</summary><p>O conteúdo é bíblico básico e evita temas em que as denominações pensam de forma diferente.</p></details>
   <details><summary>Posso imprimir mais de uma vez?</summary><p>Sim, quantas cópias precisar para as suas turmas. Não é permitido revender ou compartilhar o arquivo.</p></details>
   <a class="btn cta" data-botao="faq" href="#">Quero as 4 aulas de Natal · R$ 24,90</a>
@@ -199,12 +199,13 @@ footer{background:#F5F5F5;padding:24px 0 30px;font-size:14px;color:var(--muted)}
 var CHECKOUT_URL = 'https://pay.kiwify.com.br/v1AGGC3';
 var LOGO = '<svg viewBox="0 0 64 52" xmlns="http://www.w3.org/2000/svg" style="width:34px;height:28px;vertical-align:middle"><g stroke="#1F3A5F" stroke-width="3.2" fill="none" stroke-linecap="round"><path d="M32 20c-7-4-17-5-27-4v28c10-1 20 0 27 4 7-4 17-5 27-4V16c-10-1-20 0-27 4z" fill="#fff"/><path d="M32 20v28M11 24h14M11 30h14M11 36h14M39 24h14M39 30h14M39 36h14"/></g><circle cx="32" cy="13" r="7" fill="#F2B134"/></svg>';
 Array.prototype.forEach.call(document.querySelectorAll('.lg'), function (e) { e.outerHTML = LOGO; });
-// Contagem real de domingos até 29/11 (data do calendário, não é escassez inventada)
+// Próximo domingo antes do Natal (data real do calendário, sem escassez inventada)
 (function () {
-  var alvo = new Date(2026, 10, 29), hoje = new Date(); hoje.setHours(0,0,0,0);
-  var dias = Math.round((alvo - hoje) / 86400000), el = document.getElementById('faltam');
-  if (dias > 1) el.innerHTML = 'Faltam <b>' + dias + ' dias</b> para o 1º domingo do Advento (29/11).';
-  else if (dias >= -21) el.innerHTML = 'O Advento começou. Ainda dá: siga as aulas na ordem a partir do próximo domingo.';
+  var hoje = new Date(); hoje.setHours(0,0,0,0);
+  var doms = [new Date(2026,11,6), new Date(2026,11,13), new Date(2026,11,20)], el = document.getElementById('faltam');
+  var r = doms.filter(function (d) { return d >= hoje; });
+  if (r.length) el.innerHTML = 'Próximo domingo: <b>' + ('0'+r[0].getDate()).slice(-2) + '/12</b>. Faltam ' + r.length + (r.length > 1 ? ' domingos' : ' domingo') + ' antes do Natal.';
+  else el.innerHTML = 'As aulas também servem para o culto infantil de Natal e para o começo de janeiro.';
 })();
 // Rastreamento igual à V1: repassa utm_*, sck (= utm_content), src e fbclid ao checkout da Kiwify.
 function fbclidAtual(q) {
